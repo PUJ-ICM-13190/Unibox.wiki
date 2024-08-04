@@ -4,6 +4,9 @@ El equipo está conformado por:
 
 * Juliana Camila Castro Neiza:
 
+Nacida el 24 de junio de 2004 en Bogotá, comparte el día de nacimiento con Lionel Messi y el año de estreno de Los Increíbles. Destacó académicamente desde joven, siendo la Mejor Bachiller 2020 y estar entre los 5 mejores Icfes de Mosquera, y ganando premios en matemáticas, literatura y debate. Conocida por su carácter analítico, carismático, alternativo y disciplinado, también mostró una gran sensibilidad hacia el bienestar animal, la naturaleza y la espiritualidad. A los 15 años, se volvió vegana tras una viaje consciente y ha mantenido esta dieta durante casi cinco años. Actualmente estudia Ingeniería de sistemas en la Pontificia Universidad Javeriana, buscando enfocarse en analítica de datos y seguridad. Aunque ha sido miembro en distintos grupos estudiantiles como Ahimsa, CAPS, semillero de seguridad informática, grupos deportivos y culturales. Entre sus hobbies están el gimnasio, la nutrición, cocinar, el origami, la lectura, el cine y las excursiones.
+
+
 * 
 
 * 
