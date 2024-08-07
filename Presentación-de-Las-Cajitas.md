@@ -13,7 +13,7 @@ En la fase inicial del proyecto se plantea son reconocidos los principales usos 
 
 * Natalia Ávila:
 
-![IMG_9469](https://github.com/user-attachments/assets/c849a4d0-cd2b-41d1-a153-21f4a5991aba)
+<img src="https://github.com/user-attachments/assets/c849a4d0-cd2b-41d1-a153-21f4a5991aba" alt="IMG_9469" width="200"/>
 
 Natalia Ávila es una estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Apasionada por la tecnología, Natalia está interesada en desarrollar proyectos innovadores 
 
