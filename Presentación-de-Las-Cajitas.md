@@ -15,7 +15,7 @@ En la fase inicial del proyecto se plantea son reconocidos los principales usos 
 
 <img src="https://github.com/user-attachments/assets/c849a4d0-cd2b-41d1-a153-21f4a5991aba" alt="IMG_9469" width="150"/>
 
-Natalia Ávila es una estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Apasionada por la tecnología, Natalia está interesada en desarrollar proyectos innovadores 
+Natalia Ávila nació el 10 de junio de 2003. Es estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Apasionada por la tecnología, Natalia está interesada en desarrollar proyectos innovadores para emprendedores universitarios. Forma parte del equipo de Unibox, donde están desarrollando una aplicación móvil para optimizar el proceso de ventas que actualmente tienen los emprendedores universitarios.
 
 
 
