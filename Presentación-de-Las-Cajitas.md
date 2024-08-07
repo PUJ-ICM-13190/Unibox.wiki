@@ -11,6 +11,11 @@ Nacida el 24 de junio de 2004 en Bogotá, comparte el día de nacimiento con Lio
 
 En la fase inicial del proyecto se plantea son reconocidos los principales usos de la aplicación por parte de los usuarios. Adicionalmente, el modelado de la estructura del proyecto con sus clases y relaciones.
 
+* Natalia Ávila:
+
+![IMG_9469](https://github.com/user-attachments/assets/c849a4d0-cd2b-41d1-a153-21f4a5991aba)
+
+Natalia Ávila es una estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Apasionada por la tecnología, Natalia está interesada en desarrollar proyectos innovadores 
 
 
 
