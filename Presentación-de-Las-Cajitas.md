@@ -18,9 +18,11 @@ En la fase inicial del proyecto se plantea son reconocidos los principales usos 
 Natalia Ávila nació el 10 de junio de 2003. Es estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Apasionada por la tecnología, Natalia está interesada en desarrollar proyectos innovadores para emprendedores universitarios. Forma parte del equipo de Unibox, donde están desarrollando una aplicación móvil para optimizar el proceso de ventas que actualmente tienen los emprendedores universitarios.
 
 
+* Valentina Pedroza:
 
+<img src="https://github.com/user-attachments/assets/9d2bbb1e-9fb6-4bbb-bed9-31376bf116e7" alt="IMG_9469" width="150"/>
 
-
+Valentina Pedroza, nació el 18 de junio del 2004. Es estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Valentina le apasiona mucho aportar socialmente, es por eso que ha hecho varios voluntariados por Colombia, entre sus hobbies favoritos está viajar, cocinar y escuchar música. Además, Forma parte del equipo de Unibox, donde están desarrollando una aplicación móvil para optimizar el proceso de ventas que actualmente tienen los emprendedores universitarios.
 
  
 
