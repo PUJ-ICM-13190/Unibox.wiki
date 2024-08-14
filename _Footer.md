@@ -1,5 +1,5 @@
-<img src="![IMG-20231108-WA0011(1)](https://github.com/user-attachments/assets/15cdaf28-9428-4c95-9472-a6c4e6667dcb)" alt="Descripción de la imagen" width="300"/>
+<img src="https://github.com/user-attachments/assets/17a112a7-ea86-4023-b892-882c56c6defd" alt="Descripción de la imagen" width="200"/>
+
 
 Matias González Valencia nació el 22 de marzo de 2004. Actualmente es estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, donde se destaca como líder del semillero de robótica JAVEX y como monitor en la Vicerrectoría de Investigación. Su pasión por la biotecnología, la neurociencia y la inteligencia artificial lo ha llevado a participar activamente en proyectos innovadores, como su pertenencia al equipo de Unibox.
-
 Comprometido con el aprendizaje continuo y con la aplicación de sus conocimientos para resolver problemas y contribuir al avance tecnológico. Su enfoque en la tecnología busca no solo comprender, sino también mejorar la calidad de vida a través de soluciones prácticas y efectivas.
