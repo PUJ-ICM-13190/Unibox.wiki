@@ -25,9 +25,9 @@ Natalia Ávila nació el 10 de junio de 2003. Es estudiante de Ingeniería de Si
 Valentina Pedroza, nació el 18 de junio del 2004. Es estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Valentina le apasiona mucho aportar socialmente, es por eso que ha hecho varios voluntariados por Colombia, entre sus hobbies favoritos está viajar, cocinar y escuchar música. Además, Forma parte del equipo de Unibox, donde están desarrollando una aplicación móvil para optimizar el proceso de ventas que actualmente tienen los emprendedores universitarios.
 
 
-*Sergio Asencio:
+* Sergio Asencio:
 
-<img src="https://github.com/user-attachments/assets/c29d2ace-a634-43ca-8ed0-7c32468e66fd" alt="SA" width="150"/>
+<img src="https://github.com/user-attachments/assets/73f41996-b976-471a-a13f-53260453b570" alt="SA" width="150"/>
 
 Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Es miembro activo del semillero de robótica JAVEX, donde ha desarrollado un profundo interés en tecnologías emergentes como el cloud computing y la inteligencia artificial, además de tener un gran interés en la neurociencia y áreas afines. Sergio también se destaca por su entusiasmo en el desarrollo de proyectos innovadores, formando parte del equipo Unibox, donde contribuye en el desarrollo de una aplicación móvil destinada a optimizar el proceso de ventas para emprendedores universitarios, mejorando la calidad de vida a través de soluciones prácticas y efectivas.
 
