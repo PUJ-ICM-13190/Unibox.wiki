@@ -24,6 +24,12 @@ Natalia Ávila nació el 10 de junio de 2003. Es estudiante de Ingeniería de Si
 
 Valentina Pedroza, nació el 18 de junio del 2004. Es estudiante de Ingeniería de Sistemas en la Universidad Javeriana, actualmente cursando el sexto semestre. Valentina le apasiona mucho aportar socialmente, es por eso que ha hecho varios voluntariados por Colombia, entre sus hobbies favoritos está viajar, cocinar y escuchar música. Además, Forma parte del equipo de Unibox, donde están desarrollando una aplicación móvil para optimizar el proceso de ventas que actualmente tienen los emprendedores universitarios.
 
+* Matias Gonzalez:
+
+<img src="https://github.com/user-attachments/assets/6419b3e6-9d6d-409a-9285-884ef25cf317" width="150"/>
+
+Matias Gonzalez Valencia nació el 22 de marzo de 2004. Actualmente es estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, donde se destaca como líder del semillero de robótica JAVEX y como monitor en la Vicerrectoría de Investigación. Su pasión por la biotecnología, la neurociencia y la inteligencia artificial lo ha llevado a participar activamente en proyectos innovadores, como su pertenencia al equipo de Unibox.
+Comprometido con el aprendizaje continuo y con la aplicación de sus conocimientos para resolver problemas complejos y contribuir al avance tecnológico. Su enfoque en la tecnología busca no solo comprender, sino también mejorar la calidad de vida a través de soluciones prácticas y efectivas.
 
 * Sergio Asencio:
 
