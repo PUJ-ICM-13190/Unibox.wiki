@@ -39,7 +39,7 @@ Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de
 
 
 ### ENTREGABLES
-* ENTREGA N°1
+* **ENTREGA N°1**
 1. Diagrama de casos de uso inicial del proyecto
 
 ![Unibox_CU](https://github.com/user-attachments/assets/793a06ae-bf2f-4f5f-995d-e1d399de5d2d)
