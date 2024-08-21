@@ -38,5 +38,4 @@ Comprometido con el aprendizaje continuo y con la aplicación de sus conocimient
 Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de Ingeniería de Sistemas en la Pontificia Universidad Javeriana. Es miembro activo del semillero de robótica JAVEX, donde ha desarrollado un profundo interés en tecnologías emergentes como el cloud computing y la inteligencia artificial, además de tener un gran interés en la neurociencia y áreas afines. Sergio también se destaca por su entusiasmo en el desarrollo de proyectos innovadores, formando parte del equipo Unibox, donde contribuye en el desarrollo de una aplicación móvil destinada a optimizar el proceso de ventas para emprendedores universitarios, mejorando la calidad de vida a través de soluciones prácticas y efectivas.
 
 
-## ENTREGABLES
-
+# ENTREGABLES
