@@ -46,3 +46,4 @@ Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de
 
 
 2. Diagrama de clases inicial del Proyecto
+![Unibox_DiagramaDeClases](https://github.com/user-attachments/assets/f41adef0-eee6-46fc-9dc1-44a515de32c5)
