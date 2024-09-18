@@ -44,3 +44,13 @@ Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de
 1. Diagrama de casos de uso inicial del proyecto
 2. Diagrama de clases inicial del Proyecto
 * [Entrega1.pdf](https://github.com/user-attachments/files/16698343/Entrega1.pdf)
+
+### Entrega 1
+
+1. Modelo de negocio actualizado
+2. Historias de usuario actualizadas
+3. Diagrama de clases actualizado
+4. Mockups
+5. Navegación básica en Android Studio
+
+* [Entrega 1 - UNIBOX.pdf](https://github.com/user-attachments/files/17050414/Entrega.1.-.UNIBOX.pdf)
