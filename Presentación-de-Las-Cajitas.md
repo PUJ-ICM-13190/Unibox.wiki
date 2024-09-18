@@ -39,6 +39,7 @@ Sergio Asencio nació el 4 noviembre de 2004. Es estudiante de sexto semestre de
 
 
 ### ENTREGABLES
+### Entrega 0
 
 1. Diagrama de casos de uso inicial del proyecto
 2. Diagrama de clases inicial del Proyecto
